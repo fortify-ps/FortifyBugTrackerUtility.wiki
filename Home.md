@@ -9,7 +9,7 @@ Other file output formats can be easily supported by updating the configuration 
 See the following pages for downloads and information:
 * Binary releases: https://github.com/ryancblack/FoDBugTrackerUtility/releases
 * Usage information: https://github.com/ryancblack/FoDBugTrackerUtility/wiki/Using-FoDBugTrackerUtility
-* Extending and building the utility: (SourceCode)
+* Extending and building the utility: https://github.com/ryancblack/FoDBugTrackerUtility/wiki/FoDBugTrackerUtility-Source-Code
 
 
 
