@@ -4,6 +4,7 @@ The default FoDBugTrackerUtility configuration allows for submitting FoD vulnera
 * description: `Category: ${category} at ${primaryLocationFull}`
 * priority.name: `${{'Critical':'Highest','High':'High','Medium':'Medium','Low':'Low'}.get(severityString)}`
 * labels: `${{'FoD'}}`
+
 You can modify the fields and field contents in the configuration file.
 
 The following JIRA-related process runners are available:
