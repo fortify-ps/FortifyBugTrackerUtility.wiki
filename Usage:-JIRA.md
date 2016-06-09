@@ -1,12 +1,12 @@
 # JIRA
 The default FoDBugTrackerUtility configuration allows for submitting FoD vulnerabilities as JIRA issues. The following JIRA-related process runners are available:
-* fodUserCredentialsToJiraGrouped
+* fodUserCredentialsToJiraGrouped:
       Submit grouped vulnerabilities to JIRA, using FoD user credentials
-* fodUserCredentialsToJiraNonGrouped
+* fodUserCredentialsToJiraNonGrouped:
       Submit non-grouped vulnerabilities to JIRA, using FoD user credentials
-* fodClientCredentialsToJiraGrouped
+* fodClientCredentialsToJiraGrouped:
       Submit grouped vulnerabilities to JIRA, using FoD client credentials
-* fodClientCredentialsToJiraNonGrouped
+* fodClientCredentialsToJiraNonGrouped:
       Submit non-grouped vulnerabilities to JIRA, using FoD client credentials
 
 The main distinction between these process runners are:
