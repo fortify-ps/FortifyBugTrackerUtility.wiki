@@ -6,10 +6,7 @@ The Fortify on Demand Bug Tracker utility allows for submitting FoD vulnerabilit
 
 Other file output formats can be easily supported by updating the configuration file. Support for other bug trackers can be easily added based on the extensible process runner API.
 
-See the following pages for downloads and information:
-* Binary releases: https://github.com/ryancblack/FoDBugTrackerUtility/releases
-* Usage information: https://github.com/ryancblack/FoDBugTrackerUtility/wiki/General-Usage
-* Extending and building the utility: https://github.com/ryancblack/FoDBugTrackerUtility/wiki/Source-Code
+Binary releases can be downloaded from https://github.com/ryancblack/FoDBugTrackerUtility/releases. More information on configuration, usage and source code can be found on other pages in this Wiki.
 
 
 
