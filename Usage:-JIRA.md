@@ -1,11 +1,5 @@
 # JIRA
-The default FoDBugTrackerUtility configuration allows for submitting FoD vulnerabilities as JIRA issues. By default, the following fields will be submitted to JIRA:
-* summary: `FoD Detected ${category} at ${primaryLocationFull}`
-* description: `Category: ${category} at ${primaryLocationFull}`
-* priority.name: `${{'Critical':'Highest','High':'High','Medium':'Medium','Low':'Low'}.get(severityString)}`
-* labels: `${{'FoD'}}`
-
-You can modify the fields and field contents in the configuration file.
+The default FoDBugTrackerUtility configuration allows for submitting FoD vulnerabilities as JIRA issues. With the default configuration, the following fields will be submitted to JIRA: `summary`, `description`, `priority` and `labels`, containing information like FoD vulnerability id, category, primary location, line number, deep link and severity. The fields and field contents can be changed in the configuration file.
 
 The following JIRA-related process runners are available:
 * fodUserCredentialsToJiraGrouped:
@@ -22,11 +16,9 @@ The main distinction between these process runners are:
 * Whether to use FoD client credentials or FoD user credentials.
 
 Each of these process runners require some additional options, and support some optional options, as can be seen by running `java -jar FoDBugTrackerUtility-1.0.jar <JIRA-specific process runner id> --help`. In general, available command line options allow to specify the following:
-* FoD URL
-* FoD user credentials or FoD client credentials
-* JIRA URL
-* JIRA user credentials
+* FoD connection properties (URL, credentials, proxy)
 * FoD Release ID from which to load the vulnerabilities
+* JIRA connection properties (URL, credentials, proxy)
 * JIRA Project Key to which to submit the vulnerabilities
 * JIRA Issue Type to use for submitting vulnerabilities
 
