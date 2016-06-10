@@ -13,4 +13,4 @@ Each of these process runners may require additional options, and support option
 
 As an example, the following command would connect to FoD at https://emea.hpfod.com/ (requesting FoD user credentials from the console), retrieve the vulnerabilities for release id 1000, and write the vulnerabilities to a file named FoDOutput.csv:
 
-java -jar FoDBugTrackerUtility-1.0.jar fodUserCredentialsToFile -FoDBaseUrl https://emea.hpfod.com/ -FoDReleaseId 1000 -OutputFile FoDOutput.csv
+`java -jar FoDBugTrackerUtility-1.0.jar fodUserCredentialsToFile -FoDBaseUrl https://emea.hpfod.com/ -FoDReleaseId 1000 -OutputFile FoDOutput.csv`
