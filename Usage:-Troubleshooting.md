@@ -3,7 +3,7 @@
 This page describes some troubleshooting tips.
 
 * JRE/JVM crash: 
-    There is a known JVM defect in many Java versions which impacts the ability to use command line arguments starting with the 'J' character. See: [Java Bug ID 8132379](http://bugs.java.com/bugdatabase/view_bug.do?bug_id=8132379)
+    There is a known JVM defect in many Java versions which impacts the ability to use command line arguments starting with the 'J' character. See: [Bug ID 8132379](http://bugs.java.com/bugdatabase/view_bug.do?bug_id=8132379)
   * Workaround this issue by using `-showversion` prior to the `-jar` command.
 
 * java.lang.OutOfMemoryError: 
