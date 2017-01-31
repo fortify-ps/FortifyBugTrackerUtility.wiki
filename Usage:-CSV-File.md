@@ -3,7 +3,11 @@ The FoDToFile.xml configuration file allows for submitting FoD vulnerabilities t
 FoDToFile.xml defines only a single process runner:
 * fodToFileNonGrouped: Write vulnerability data to file, using FoD client or user credentials
 
-This process runner may require additional options, and may support optional options, as can be seen by running `java -jar FoDBugTrackerUtility-1.1.jar --configFile FoDToFile.xml fodToFileNonGrouped--help`. In general, available command line options allow to specify the following:
+This process runner may require additional options, and may support optional options, as can be seen by running the following command:
+
+`java -jar FoDBugTrackerUtility-1.1.jar --configFile FoDToFile.xml fodToFileNonGrouped--help`. 
+
+In general, available command line options allow to specify the following:
 
 * FoD connection properties (URL, credentials, proxy)
 * FoD Release ID from which to load the vulnerabilities
