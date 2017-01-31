@@ -1,13 +1,12 @@
 # General Usage
-In order to run the utility, you will need to have a Java Runtime Environment installed. After unpacking the release zip file (or building from source), you can get usage information by running the following command:
-`java -showversion -jar FoDBugTrackerUtility-1.0.jar --help`
+In order to run the utility, you will need to have a Java Runtime Environment installed. After unpacking the release zip file you can get usage information by running the following command:  
+`java -jar FoDBugTrackerUtility-1.1.jar --help`
 
-This command will show you a list of available command line options. Assuming the default FoDBugTrackerUtility.xml configuration file can be found in the same directory as the jar-file, this command will also show you the list of available process runners together with a short description. 
+The utility comes bundled with multiple sample configuration files for different use cases. Currently there are configuration files to submit issues to Jira (FoDToJira.xml) or to write vulnerability information to a CSV file (FoDToFile.xml).
 
-Each process runner implements a specific use case, for example for submitting FoD vulnerabilities to JIRA or for submitting FoD vulnerabilities to a file. Each process runner may require a different set of command line options. The list of required and optional options can be shown by running the following command:
-`java -showversion -jar FoDBugTrackerUtility-1.0.jar <processRunnerId> --help`
+A list of available process runner id’s that can be run is displayed if a valid configuration file is specified. A configuration file can be specified using the --configFile option, for example:
+`java -jar FoDBugTrackerUtility-1.1.jar --configFile FoDToJira.xml --help`
 
-For more information on available command line options, for example to specify a different configuration file location or to enable logging, please see the command output.
-
-
+A list of available options for a specific process runner id is displayed when including a process runner id on the command line, for example:
+`java -jar FoDBugTrackerUtility-1.1.jar --configFile FoDToJira.xml fodToJiraGrouped --help`
 
