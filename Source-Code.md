@@ -1,7 +1,8 @@
 # Source Code
 To build the utility from source, clone all source code from the repository (or download the release source zip), navigate to the processrunner-bugtracker-root directory and run `mvn clean package`. This will build all necessary modules, and generate the following relevant files in the processrunner-bugtracker-root/processrunner-bugtracker/target directory:
-- FoDBugTrackerUtility-1.0.jar: Runnable jar-file containing all relevant code and dependencies
-- FoDBugTrackerUtility.xml: Default configuration file containing default configurations for all supported integrations
+- FoDBugTrackerUtility-1.1.jar: Runnable jar-file containing all relevant code and dependencies
+- FoDToJira.xml: Default configuration file containing default configurations for submitting vulnerabilities to Jira, and managing Jira issue state
+- FoDToFile.xml: Default configuration file containing default configurations for writing vulnerabilities to a CSV file
 
 Module overview
 ====
@@ -13,6 +14,7 @@ Module overview
   - processrunner-bugtracker-file: Functionality for submitting vulnerability information to a file.
   - processrunner-bugtracker-fod: Functionality for retrieving vulnerability information from FoD.
   - processrunner-bugtracker-jira: Functionality for submitting issues to JIRA.
+  - processrunner-bugtracker-archer: Functionality for submitting vulnerabilities to RSA Archer (not yet functional).
 
 Adding support for new bug trackers
 ====
@@ -21,4 +23,6 @@ Given the generic architecture of the utility, it should be quite easy to add su
 - Add the module to pom.xml in processrunner-bugtracker-root, both as a module-element and in the dependencyManagement section
 - Add the module as a dependency in the pom.xml in processrunner-bugtracker
 - Implement the actual functionality for submitting issues by implementing one or more IProcessor implementations and supporting classes
-- Add the bugtracker-specific configuration like default context(s) and process runner(s) to the FoDBugTrackerUtility.xml configuration file
+- Add bugtracker-specific configuration files to the processrunner-config folder in the processrunner-bugtracker project. Usually you will need to add two configuration files. Please see the existing configuration files for examples.
+  - processrunner-config/components/connection/[name]ConnectionConfig.xml, containing the beans for managing connections to the bug tracker.
+  - processrunner-config/FoDTo[name].xml, which imports FoDConnectionConfig.xml, FoDInputConfig.xml and [name]ConnectionConfig.xml, and then defines the necessary processor and process-runner beans for submitting vulnerabilities to the bug tracker, and optionally managing issue state.
