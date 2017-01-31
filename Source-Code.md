@@ -3,6 +3,7 @@ To build the utility from source, clone all source code from the repository (or 
 - FoDBugTrackerUtility-1.1.jar: Runnable jar-file containing all relevant code and dependencies
 - FoDToJira.xml: Default configuration file containing default configurations for submitting vulnerabilities to Jira, and managing Jira issue state
 - FoDToFile.xml: Default configuration file containing default configurations for writing vulnerabilities to a CSV file
+- FoDToArcher.xml: Not yet functional default configuration file containing default configurations for submitting vulnerabilities to RSA Archer
 
 Module overview
 ====
