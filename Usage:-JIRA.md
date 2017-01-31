@@ -11,7 +11,7 @@ FoDToJira.xml defines the following process runners:
 
 Each of these process runners require some additional options, and support some optional options, as can be seen by running the following command:
 
-`java -jar FoDBugTrackerUtility-1.1.jar <JIRA-specific process runner id> --help` 
+`java -jar FoDBugTrackerUtility-1.1.jar --configFile FoDToJira.xml <JIRA-specific process runner id> --help` 
 
 In general, available command line options allow to specify the following:
 * FoD connection properties (URL, credentials, proxy)
@@ -22,8 +22,8 @@ In general, available command line options allow to specify the following:
 
 As an example, the following command would connect to FoD at https://emea.hpfod.com/ (requesting FoD credentials from the console), retrieve the vulnerabilities for release id 1000, group the vulnerabilities by category and filename, and submit them to JIRA project PRJ at https://myjira/ (requesting JIRA credentials from the console):
 
-`java -jar FoDBugTrackerUtility-1.1.jar fodToJiraGrouped -FoDBaseUrl https://emea.hpfod.com/ -FoDReleaseId 1000 -JiraBaseUrl https://myjira/ -JiraProjectKey PRJ`
+`java -jar FoDBugTrackerUtility-1.1.jar --configFile FoDToJira.xml fodToJiraGrouped -FoDBaseUrl https://emea.hpfod.com/ -FoDReleaseId 1000 -JiraBaseUrl https://myjira/ -JiraProjectKey PRJ`
 
 The following example would connect to FoD at https://emea.hpfod.com/ (requesting FoD credentials from the console), retrieve the vulnerabilities for release id 1000 for which a Jira issue has been previously submitted, and then update the corresponding Jira issue state at https://myjira/ (requesting Jira credentials from the console):
 
-`java -jar FoDBugTrackerUtility-1.1.jar fodToJiraUpdateBugTrackerState-FoDBaseUrl https://emea.hpfod.com/ -FoDReleaseId 1000 -JiraBaseUrl https://myjira/`
+`java -jar FoDBugTrackerUtility-1.1.jar --configFile FoDToJira.xml fodToJiraUpdateBugTrackerState-FoDBaseUrl https://emea.hpfod.com/ -FoDReleaseId 1000 -JiraBaseUrl https://myjira/`
