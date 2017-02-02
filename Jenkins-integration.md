@@ -15,7 +15,7 @@ Once all prerequisites have been installed and configured, we will create a new,
 
 The job will have a single 'Execute Shell' or 'Execute Windows batch command' build step. This build step can do some processing on the job parameters if necessary, and then invoke FoDBugTrackerUtility with the correct parameters. 
 
-An example job definition can be found in the attached 'Jenkins - RunFoDToJiraBugTrackerUtility Config.pdf' document.
+An example job definition can be found here: [Jenkins-Config-RunFoDToJiraBugTrackerUtility.pdf](Jenkins-Config-RunFoDToJiraBugTrackerUtility.pdf).
 
 ## Invoking FoD Uploader Plugin and FoDBugTrackerUtility from regular build job
 Now that we have the generic job for submitting vulnerabilities to our bug tracker, we can configure our regular build as follows:
@@ -23,5 +23,5 @@ Now that we have the generic job for submitting vulnerabilities to our bug track
 * Run 'Fortify Uploader Plugin' as a post-build action to upload the source code to FoD and start a scan. Important: The FoD Uploader Plugin will need to be configured to wait for the scan to be completed. With the current version of the Uploader Plugin, you will need to configure a polling interval in the global plugin settings.
 * Run 'Trigger parameterized build on other projects' as a post build action (after 'Fortify Uploader Plugin') to invoke the generic FoDBugTrackerUtility job that we set up previously.
 
-An example job definition can be found in the attached 'Jenkins - EightBall Config.pdf' document.
+An example job definition can be found here: [Jenkins-Config-EightBall.pdf](Jenkins-Config-EightBall.pdf)
 
