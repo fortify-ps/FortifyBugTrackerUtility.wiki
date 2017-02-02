@@ -1,9 +1,9 @@
 * [[Home]]
 * [[Configuration]]
 * Usage
-  * [General][Usage:-General]
-  * [JIRA][Usage:-JIRA]
-  * [CSV File][Usage:-CSV-File]
-  * [Troubleshooting][Usage:-Troubleshooting]
+  * [[General]]
+  * [[JIRA]]
+  * [[CSV File]]
+* [[Troubleshooting]]
 * [[Jenkins-integration]]
 * [[Source-Code]]
