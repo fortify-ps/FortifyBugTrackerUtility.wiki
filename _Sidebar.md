@@ -5,5 +5,5 @@
   * [[JIRA]]
   * [[CSV File]]
 * [[Troubleshooting]]
-* [[Jenkins-integration]]
-* [[Source-Code]]
+* [[Jenkins integration]]
+* [[Source Code]]
