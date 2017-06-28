@@ -1,6 +1,6 @@
 # FortifyBugTrackerUtility
 
-The Fortify on Demand Bug Tracker utility allows for submitting vulnerabilities from either Fortify on Demand (FoD) or Software Security Center (SSC) to various bug trackers and other external systems. The following table
+FortifyBugTrackerUtility allows for submitting vulnerabilities from either Fortify on Demand (FoD) or Software Security Center (SSC) to various bug trackers and other external systems. The following table
 lists the currently supported functionalities.
 
 | Target System | From FoD | From SSC | Grouping | State Management | Remarks |
