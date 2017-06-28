@@ -1,3 +1,5 @@
+**_This page has not yet been updated to reflect the changes between version 1.1 and 2.0_**
+
 # JIRA
 The FoDToJira.xml configuration file allows for submitting FoD vulnerabilities as JIRA issues. With the default configuration, the following fields will be submitted to JIRA: `summary`, `description`, `priority` and `labels`, containing information like FoD vulnerability id, vulnerability status, category, primary location, line number, deep link and severity. The fields and field contents can be changed in the configuration file.
 
