@@ -1,3 +1,5 @@
+**_This page has not yet been updated to reflect the changes between version 1.1 and 2.0_**
+
 The FoDToFile.xml configuration file allows for submitting FoD vulnerabilities to a CSV file that can be used to import vulnerability information to some other system. With the default configuration, the following information from FoD will be written to the CSV file: id's, category, primary location, severity and deep link.
 
 FoDToFile.xml defines only a single process runner:
