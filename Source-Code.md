@@ -1,3 +1,5 @@
+**_This page has not yet been updated to reflect the changes between version 1.1 and 2.0_**
+
 # Source Code
 To build the utility from source, clone all source code from the repository (or download the release source zip), navigate to the processrunner-bugtracker-root directory and run `mvn clean package`. This will build all necessary modules, and generate the following relevant files in the processrunner-bugtracker-root/processrunner-bugtracker/target directory:
 - FoDBugTrackerUtility-1.1.jar: Runnable jar-file containing all relevant code and dependencies
