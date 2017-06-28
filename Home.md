@@ -1,12 +1,18 @@
-# FoDBugTrackerUtility
+# FortifyBugTrackerUtility
 
-The Fortify on Demand Bug Tracker utility allows for submitting FoD vulnerabilities to various bug trackers. Currently, FoD vulnerabilities can be submitted to any of the following:
-* JIRA
-* CSV file (used for bug trackers that can load issues from CSV files)
+The Fortify on Demand Bug Tracker utility allows for submitting vulnerabilities from either Fortify on Demand (FoD) or Software Security Center (SSC) to various bug trackers and other external systems. The following table
+lists the currently supported functionalities.
 
-Other file output formats can be easily supported by updating the configuration file. Support for other bug trackers can be easily added based on the extensible process runner API.
+| Target System | From FoD | From SSC | Grouping | State Management | Remarks |
+| ------------- | -------- | -------- |--------- | ---------------- | ------- |
+| RSA Archer    | Yes      | Yes      | No       | No               | Currently only supports text and value list field types |
+| CSV File      | Yes      | Yes      | No       | No               | By default, a separate output file is written for each application version/release. All relevant vulnerabilities are exported on each run, overwriting any existing files |
+| Atlassian Jira | Yes     | Yes      | Yes      | Yes              | |
+| ALM Octane     | Yes     | Yes      | Yes      | Yes              | State transition comments are not yet supported |
+| Microsoft TFS  | Yes     | Yes      | Yes      | Yes              | Additional state transitions may need to be configured |
+| SSC Bug Trackers | No    | Yes      | Yes      | Performed by SSC | Sample configuration for SSC TFS bug tracker included, other SSC bug trackers require corresponding configuration files to be added |
 
-Binary releases can be downloaded from https://github.com/HPFOD/FoDBugTrackerUtility/releases. More information on configuration, usage and source code can be found on other pages in this Wiki; see the pages listed on the right side.
+Binary releases can be downloaded from https://github.com/HPFOD/FoDBugTrackerUtility/releases. More information on configuration, usage and source code can be found on other pages in this Wiki; see the pages listed on the right side. Note that not all Wiki pages have yet been updated for this new 2.0 release.
 
 
 
