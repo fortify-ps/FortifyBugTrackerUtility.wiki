@@ -12,7 +12,7 @@ lists the currently supported functionalities.
 | Microsoft TFS  | Yes     | Yes      | Yes      | Yes              | Additional state transitions may need to be configured |
 | SSC Bug Trackers | No    | Yes      | Yes      | Performed by SSC | Sample configuration for SSC TFS bug tracker included, other SSC bug trackers require corresponding configuration files to be added |
 
-Binary releases can be downloaded from https://github.com/HPFOD/FoDBugTrackerUtility/releases. More information on configuration, usage and source code can be found on other pages in this Wiki; see the pages listed on the right side. Note that not all Wiki pages have yet been updated for this new 2.0 release.
+Binary releases can be downloaded from https://github.com/HPFOD/FoDBugTrackerUtility/releases. More information on configuration, usage and source code can be found on other pages in this Wiki; see the pages listed on the right side. Note that not all Wiki pages have yet been updated for the new 3.0 release.
 
 
 
