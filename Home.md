@@ -1,7 +1,18 @@
 # FortifyBugTrackerUtility
 
-FortifyBugTrackerUtility allows for submitting vulnerabilities from either Fortify on Demand (FoD) or Software Security Center (SSC) to various bug trackers and other external systems. The following table
-lists the currently supported functionalities.
+FortifyBugTrackerUtility allows for submitting vulnerabilities from either Fortify on Demand (FoD) or Software Security Center (SSC) to various bug trackers and other external systems. The following tables list the currently supported functionalities.
+
+| Source System | Remarks |
+| ------------- | ------- |
+| SSC           | Submitted issue link can be stored as a native SSC bug tracker link or as an SSC custom tag value |
+|               | Storing as a native SSC bug tracker link requires the 'Add Existing Bugs' bug tracker integration to be configured for the application version |
+|               | Current bug tracker issue state can be stored as an SSC custom tag value |
+|               | Application versions can be automatically mapped to bug tracker projects based on application version attributes |
+|               | Application versions to be processed can be automatically determined based on application version attributes and other criteria |
+| FoD           | Submitted issue link can be stored in the FoD bugLink field, or as vulnerability comments |
+|               | Does not support showing additional information about the current state of submitted issues |
+|               | FoD only supports custom attributes at application level, not release level. As such automated mapping to bug tracker projects and automated processing of releases is more limited | 
+
 
 | Target System | From FoD | From SSC | Grouping | State Management | Remarks |
 | ------------- | -------- | -------- |--------- | ---------------- | ------- |
