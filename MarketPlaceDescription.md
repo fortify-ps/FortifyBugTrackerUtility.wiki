@@ -10,7 +10,7 @@ Some advantages compared to the native bug tracker functionality included with F
 - Fully automated workflow; the utility can be run on a scheduled basis or as part of build jobs
 - Fully configurable; many scenarios can be supported without requiring any code changes
 - Open source, allowing for easily adding support for other systems
-- May support external systems that are not yet supported by FoD/SSC
+- May support external systems that are not (yet) supported by FoD/SSC
 - Supports submitting a single vulnerability to multiple external systems
 - For FoD: Allows for submitting issues to on-premise bug trackers without requiring a direct connection between FoD and the on-premise bug tracker
 
