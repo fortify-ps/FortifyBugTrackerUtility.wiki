@@ -16,4 +16,4 @@ Some advantages compared to the native bug tracker functionality included with F
 
 For detailed usage and configuration instructions, please refer to the documentation included with the distribution zip file.
 
-Note that this utility is not supported through the regular Fortify support channels. If you require any assistance or support, please reach out to your Fortify Professional Services representative.
+This utility was developed by Fortify Professional Services in collaboration with the customer community. The plugin is provided as-is and is not supported through the regular Fortify support channels. If you require assistance with deployment, bug fixes or enhancements, we encourage you to reach out to your Fortify Professional Services representative, or send an email to fortify-plugins-request@microfocus.com.
